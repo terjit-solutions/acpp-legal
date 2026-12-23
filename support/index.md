@@ -49,4 +49,4 @@ Privacy policy: [https://terjit-solutions.github.io/acpp-legal/privacy/]({{ site
 ## Installing the app
 
 - **iPhone (TestFlight):** open the TestFlight link you were given on your iPhone, install TestFlight if asked, then install ACPP Operations.
-- **Android:** open the install link you were given on your Android phone and download the file. If the phone asks, allow installing apps from this source (your browser or file manager). Then open the downloaded file, tap Install, and open ACPP Operations.
+- **Android:** open the install link the ops desk gives you on your Android phone (drivers get it by WhatsApp) and download the file. If the phone asks, allow installing apps from this source (your browser or file manager). Then open the downloaded file, tap Install, and open ACPP Operations.
