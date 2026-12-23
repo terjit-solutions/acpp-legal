@@ -1,0 +1,75 @@
+---
+title: ACPP Operations - Politique de confidentialité
+lang: fr
+---
+
+{% include langswitch.html lang="fr" page="privacy" %}
+
+# ACPP Operations : Politique de confidentialité
+
+**Date d'effet :** 21 décembre 2026
+**Version :** 1.0
+
+## Qui gère cette application
+
+ACPP Operations est l'application interne de l'équipe des opérations de la Conférence africaine pour la paix, à Nouakchott (Mauritanie), du 9 au 11 janvier 2027. Elle est réservée aux administrateurs, responsables de flotte, réceptions d'hôtel, chauffeurs et personnel ou bénévoles. Il n'y a pas d'inscription publique : un administrateur crée chaque compte. L'application est distribuée aux testeurs par Apple TestFlight sur iPhone et par un lien d'installation sur Android.
+
+Responsable du traitement : Ely Boidaha, East Lansing, Michigan, États-Unis.
+Contact pour les questions de confidentialité : elyboidaha@gmail.com
+
+## Données collectées
+
+- **Votre nom et votre identifiant**, saisis par un administrateur. Nous ne collectons pas votre adresse e-mail.
+- **L'identifiant de votre compte**, qui relie vos actions à votre compte.
+- **Votre numéro de téléphone**, si un administrateur le saisit (personnel et chauffeurs).
+- **Votre position précise**, uniquement pendant votre service (chauffeur) ou votre pointage (personnel), y compris lorsque l'application est en arrière-plan. Un chauffeur en service envoie sa position souvent (environ toutes les 15 secondes, ou tous les 10 mètres de déplacement) ; une personne pointée envoie une position environ toutes les 60 minutes (réglable par un administrateur, de 15 à 120 minutes), plus une position à la sortie ou au retour dans la zone du lieu. Elle s'arrête à la fin du service ou au départ ; votre téléphone indique que la position est utilisée. Les points de départ et de destination enregistrés par les utilisateurs sont aussi conservés.
+- **Les noms des invités et le nombre de passagers** saisis par une réception d'hôtel ou un responsable de flotte pour une course, avec le départ, la destination, les heures et l'état de la course.
+- **Un identifiant d'appareil (jeton de notification)**. Aucun utilisateur ne peut le lire. Le modèle de l'appareil et la version du système sont aussi envoyés avec un rapport de plantage, pour le diagnostiquer.
+- **Les données de plantage et de performance** (l'erreur, les versions du logiciel, des comptages anonymes de sessions sans plantage), sans votre nom ; positions, téléphones, noms et longs numéros sont retirés avant l'envoi.
+- **Un historique de vos actions** dans l'application, conservé pour rendre compte des opérations ; il ne peut pas être modifié.
+- **Votre mot de passe, comme indiqué ci-dessous.**
+
+Nous n'utilisons pas vos données pour la publicité ni pour vous suivre dans d'autres applications. Nous ne vendons pas vos données.
+
+**Mots de passe.** La connexion est gérée par Supabase Authentication. Pendant l'événement, nous conservons aussi une copie chiffrée de chaque mot de passe qu'un administrateur définit à la création ou à la réinitialisation d'un compte. Les administrateurs autorisés peuvent consulter ce mot de passe pour vous aider à vous connecter, et chaque consultation est enregistrée (qui a consulté quel compte, jamais le mot de passe). Si vous choisissez votre propre mot de passe, cette copie est supprimée et personne ne peut consulter votre nouveau mot de passe. Après l'événement, toutes les copies conservées sont supprimées et de nouveaux mots de passe sont délivrés.
+
+**Numéros de téléphone des chauffeurs.** Votre numéro de téléphone est visible par le responsable de flotte et les opérations, et par l'hôtel pour la course sur laquelle vous êtes ou lorsqu'aucun chauffeur ne répond à sa demande.
+
+**Fonctions absentes de cette version.** La base de données contient aussi des tables pour la finance, les achats de carburant (avec photos) et l'audit. Elles sont désactivées : aucun écran n'y mène et aucun compte de ces rôles n'est créé. Si elles sont activées plus tard, cette politique sera mise à jour d'abord.
+
+## Finalités
+
+Uniquement le fonctionnement de la conférence : proposer chaque course au chauffeur libre le plus proche, enregistrer la présence du personnel (le pointage ne fonctionne que dans la zone du lieu), montrer aux responsables de flotte et aux hôtels où est le chauffeur et quand la voiture arrive pour leurs courses, envoyer des notifications de travail, tenir l'historique d'audit, corriger les plantages et suivre le bon fonctionnement.
+
+## Qui voit quoi
+
+Chacun ne voit que ce que son rôle exige. Vos collègues ne voient jamais votre position. Les administrateurs voient les pointages et, pour les vérifier, les positions enregistrées. Le responsable de flotte voit les dernières positions des chauffeurs, leurs téléphones, voitures et courses, y compris les noms des invités. Une réception d'hôtel voit le chauffeur, la voiture et l'heure d'arrivée estimée de ses propres courses.
+
+## Durée de conservation
+
+- **Positions :** supprimées automatiquement 90 jours après la fin de la conférence, soit à partir du 11 avril 2027.
+- **Noms d'invités :** supprimés automatiquement 90 jours après la fin de la conférence.
+- **Pointages** (heures d'arrivée et de départ, lieu) : conservés 2 ans.
+- **Courses et historique d'audit :** conservés 10 ans. Les mises à jour de position courantes ne sont pas conservées dans l'historique.
+- **Mots de passe conservés :** supprimés après l'événement.
+- **Votre compte :** jusqu'à votre demande de suppression, ou jusqu'à sa clôture par un administrateur après l'événement.
+
+## Partage
+
+Uniquement avec les services qui font fonctionner l'application : Supabase (base de données, connexion, stockage), Expo, Apple et Google (notifications : Apple sur iPhone, Google sur Android), Apple Plans (cartes sur iPhone), Google Maps (cartes sur Android) et Sentry (données de plantage et de performance sans votre nom).
+
+## Vos droits : accès et suppression
+
+Vous pouvez demander à voir vos données, à les corriger ou à supprimer votre compte : dans l'application, ouvrez l'onglet Profil et touchez « Supprimer mon compte » (le compte est archivé aussitôt, ce qui vous déconnecte, et un administrateur est prévenu) ; ou écrivez à elyboidaha@gmail.com, ou demandez à un administrateur. Sous 30 jours, un administrateur supprime ou anonymise votre nom, votre numéro de téléphone et votre nom d'utilisateur. Les registres d'audit et financiers sont conservés aussi longtemps que l'exigent les obligations financières et d'audit ; les données personnelles ailleurs sont supprimées sur demande. Ces registres conservés peuvent encore contenir le nom, le numéro de téléphone et le nom d'utilisateur avec lesquels ils ont été créés. La suppression se fait à la main, jamais automatiquement. La demande est refusée, avec un message qui explique quoi faire, si vous êtes le dernier administrateur, un chauffeur en service, une personne pointée, ou un chauffeur, une réception d'hôtel ou un responsable de flotte avec une course ou commande ouverte. Les comptes de démonstration utilisés pour l'examen de l'application ne peuvent pas utiliser cette demande.
+
+## Sécurité
+
+Les échanges avec les serveurs utilisent HTTPS. Chaque rôle ne lit que les données dont il a besoin, ce qui est imposé dans la base de données et pas seulement dans l'application. La session est chiffrée sur votre téléphone, avec une clé conservée dans le Trousseau iOS (iPhone) ou le Keystore Android (Android).
+
+## Enfants
+
+L'application est destinée au personnel adulte de la conférence.
+
+## Modifications
+
+En cas de changement, nous mettons à jour cette page et sa date d'effet.

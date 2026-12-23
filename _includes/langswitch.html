@@ -1,0 +1,9 @@
+{%- comment -%} Usage: include langswitch.html lang="en|fr|ar" page="privacy|support|home" {%- endcomment -%}
+{%- assign p = include.page -%}
+{%- if p == "home" -%}{%- assign en_url = "/" -%}{%- assign fr_url = "/fr/" -%}{%- assign ar_url = "/ar/" -%}
+{%- else -%}{%- assign en_url = "/" | append: p | append: "/" -%}{%- assign fr_url = en_url | append: "fr/" -%}{%- assign ar_url = en_url | append: "ar/" -%}{%- endif -%}
+<p class="langswitch" dir="ltr" style="font-size:0.95em">
+{%- if include.lang == "en" %}<strong>EN</strong>{% else %}<a href="{{ site.baseurl }}{{ en_url }}">EN</a>{% endif %} |
+{%- if include.lang == "fr" %} <strong>FR</strong>{% else %} <a href="{{ site.baseurl }}{{ fr_url }}">FR</a>{% endif %} |
+{%- if include.lang == "ar" %} <strong lang="ar">العربية</strong>{% else %} <a href="{{ site.baseurl }}{{ ar_url }}" lang="ar">العربية</a>{% endif %}
+</p>
