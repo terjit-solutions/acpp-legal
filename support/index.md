@@ -7,7 +7,7 @@ lang: en
 
 # ACPP Operations: Support
 
-ACPP Operations is the operations app of the African Conference for Peace (Nouakchott, January 9-11, 2027). It is used by conference admins, fleet managers, hotel desks, drivers and staff or volunteers.
+ACPP Operations is the operations app of the African Conference for Peace (Nouakchott, January 12-14, 2027). It is used by conference admins, fleet managers, hotel desks, drivers and staff or volunteers.
 
 ## Contact
 

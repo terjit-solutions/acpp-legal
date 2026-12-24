@@ -7,7 +7,7 @@ lang: fr
 
 # ACPP Operations : Assistance
 
-ACPP Operations est l'application d'exploitation de la Conférence africaine pour la paix (Nouakchott, 9 au 11 janvier 2027). Elle est utilisée par les administrateurs, les responsables de flotte, les réceptions d'hôtel, les chauffeurs et le personnel ou les bénévoles.
+ACPP Operations est l'application d'exploitation de la Conférence africaine pour la paix (Nouakchott, 12 au 14 janvier 2027). Elle est utilisée par les administrateurs, les responsables de flotte, les réceptions d'hôtel, les chauffeurs et le personnel ou les bénévoles.
 
 ## Contact
 
