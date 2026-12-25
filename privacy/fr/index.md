@@ -7,8 +7,8 @@ lang: fr
 
 # ACPP Operations : Politique de confidentialité
 
-**Date d'effet :** 21 décembre 2026
-**Version :** 1.0
+**Date d'effet :** 25 décembre 2026
+**Version :** 1.1
 
 ## Qui gère cette application
 
@@ -22,7 +22,7 @@ Contact pour les questions de confidentialité : elyboidaha@gmail.com
 - **Votre nom et votre identifiant**, saisis par un administrateur. Nous ne collectons pas votre adresse e-mail.
 - **L'identifiant de votre compte**, qui relie vos actions à votre compte.
 - **Votre numéro de téléphone**, si un administrateur le saisit (personnel et chauffeurs).
-- **Votre position précise**, uniquement pendant votre service (chauffeur) ou votre pointage (personnel), y compris lorsque l'application est en arrière-plan. Un chauffeur en service envoie sa position souvent (environ toutes les 15 secondes, ou tous les 10 mètres de déplacement) ; une personne pointée envoie une position environ toutes les 60 minutes (réglable par un administrateur, de 15 à 120 minutes), plus une position à la sortie ou au retour dans la zone du lieu. Elle s'arrête à la fin du service ou au départ ; votre téléphone indique que la position est utilisée. Les points de départ et de destination enregistrés par les utilisateurs sont aussi conservés.
+- **Votre position précise**, uniquement pendant votre service (chauffeur) ou votre pointage (personnel et bénévoles), y compris lorsque l'application est en arrière-plan. Un chauffeur en service est suivi en continu (environ toutes les 15 secondes ou tous les 10 mètres) ; une personne pointée envoie un point de présence environ toutes les heures (environ toutes les 60 minutes, réglable par un administrateur de 15 à 120 minutes), plus une alerte à la sortie ou au retour dans la zone de travail. Elle s'arrête à la fin du service ou au départ ; votre téléphone indique que la position est utilisée. Les points de départ et de destination enregistrés par les utilisateurs sont aussi conservés.
 - **Les noms des invités et le nombre de passagers** saisis par une réception d'hôtel ou un responsable de flotte pour une course, avec le départ, la destination, les heures et l'état de la course.
 - **Un identifiant d'appareil (jeton de notification)**. Aucun utilisateur ne peut le lire. Le modèle de l'appareil et la version du système sont aussi envoyés avec un rapport de plantage, pour le diagnostiquer.
 - **Les données de plantage et de performance** (l'erreur, les versions du logiciel, des comptages anonymes de sessions sans plantage), sans votre nom ; positions, téléphones, noms et longs numéros sont retirés avant l'envoi.
@@ -39,7 +39,7 @@ Nous n'utilisons pas vos données pour la publicité ni pour vous suivre dans d'
 
 ## Finalités
 
-Uniquement le fonctionnement de la conférence : proposer chaque course au chauffeur libre le plus proche, enregistrer la présence du personnel (le pointage ne fonctionne que dans la zone du lieu), montrer aux responsables de flotte et aux hôtels où est le chauffeur et quand la voiture arrive pour leurs courses, envoyer des notifications de travail, tenir l'historique d'audit, corriger les plantages et suivre le bon fonctionnement.
+Uniquement le fonctionnement de la conférence : proposer chaque course au chauffeur libre le plus proche, enregistrer la présence du personnel (le pointage ne fonctionne que dans la zone de travail), montrer aux responsables de flotte et aux hôtels où est le chauffeur et quand la voiture arrive pour leurs courses, envoyer des notifications de travail, tenir l'historique d'audit, corriger les plantages et suivre le bon fonctionnement.
 
 ## Qui voit quoi
 

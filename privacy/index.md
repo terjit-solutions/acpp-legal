@@ -7,8 +7,8 @@ lang: en
 
 # ACPP Operations: Privacy Policy
 
-**Effective date:** December 21, 2026
-**Version:** 1.0
+**Effective date:** December 25, 2026
+**Version:** 1.1
 
 ## Who runs this app
 
@@ -22,7 +22,7 @@ Contact for privacy questions: elyboidaha@gmail.com
 - **Your name and username.** An admin enters them when creating your account. We do not collect your email address: the sign-in name is a username kept internally as `username@acpp.local`.
 - **Your account ID**, which links your actions to your account.
 - **Your phone number**, if an admin enters it (staff and drivers).
-- **Your precise location**, only while you are a driver on duty or a staff member clocked in, including while the app is in the background. A driver on duty sends their position often (about every 15 seconds, or every 10 metres of movement), with its accuracy and the time. A clocked-in staff member sends one position about every 60 minutes (an admin can set 15 to 120 minutes), plus one when they leave or re-enter the venue zone. Location stops when you end your shift or clock out; your phone shows that location is in use while it runs. Ride pickup and destination points that users save are also stored.
+- **Your precise location**, only while you are a driver on duty or a staff member or volunteer clocked in, including while the app is in the background. A driver on duty is tracked continuously (about every 15 seconds or 10 metres), with the position's accuracy and the time. A clocked-in staff member or volunteer sends a check-in about every hour (about every 60 minutes; an admin can set 15 to 120 minutes), plus an alert when they leave or re-enter the work zone. Location stops when you end your shift or clock out; your phone shows that location is in use while it runs. Ride pickup and destination points that users save are also stored.
 - **Names of guests and the number of passengers** that a hotel desk or fleet manager enters for a ride, and the ride's pickup, destination, times and status.
 - **A device identifier (push token)**, so the app can send you work notifications (for example ride offers). No app user can read push tokens. The device model and operating system version are also sent with a crash report, to diagnose it.
 - **Crash and performance data**, if the app crashes: the error, the app and phone software version, and anonymous crash-free-session counts. They are not linked to your name, and locations, phone numbers, names and long numbers are removed before they are sent.
@@ -42,7 +42,7 @@ We do not use your data for advertising. We do not track you across other apps o
 Only to run the conference:
 
 - to offer each ride to the nearest free driver;
-- to record staff attendance at their workplace (clock-in works only inside the venue zone);
+- to record staff attendance at their workplace (clock-in works only inside the work zone);
 - to show fleet managers and hotel desks where a driver is and when the car will arrive, for their rides;
 - to send you notifications about your work;
 - to keep an audit record, and to fix crashes and keep the app running well.
