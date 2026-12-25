@@ -31,7 +31,7 @@ Contact pour les questions de confidentialité : elyboidaha@gmail.com
 
 Nous n'utilisons pas vos données pour la publicité ni pour vous suivre dans d'autres applications. Nous ne vendons pas vos données.
 
-**Mots de passe.** La connexion est gérée par Supabase Authentication. Pendant l'événement, nous conservons aussi une copie chiffrée de chaque mot de passe qu'un administrateur définit à la création ou à la réinitialisation d'un compte. Les administrateurs autorisés peuvent consulter ce mot de passe pour vous aider à vous connecter, et chaque consultation est enregistrée (qui a consulté quel compte, jamais le mot de passe). Si vous choisissez votre propre mot de passe, cette copie est supprimée et personne ne peut consulter votre nouveau mot de passe. Après l'événement, toutes les copies conservées sont supprimées et de nouveaux mots de passe sont délivrés.
+**Mots de passe.** La connexion est gérée par Supabase Authentication. Pendant l'événement, nous conservons aussi une copie chiffrée du mot de passe qu'un administrateur définit à la création ou à la réinitialisation d'un compte non administrateur. Les administrateurs autorisés peuvent consulter le mot de passe des comptes non administrateurs pour aider le titulaire du compte à se connecter ; les mots de passe des comptes administrateurs ne peuvent pas être consultés. Chaque consultation est enregistrée (qui a consulté quel compte, jamais le mot de passe). Si vous choisissez votre propre mot de passe, cette copie est supprimée et personne ne peut consulter votre nouveau mot de passe. Toutes les copies conservées sont supprimées 7 jours après la fin de l'événement, et de nouveaux mots de passe sont délivrés.
 
 **Numéros de téléphone des chauffeurs.** Votre numéro de téléphone est visible par le responsable de flotte et les opérations, et par l'hôtel pour la course sur laquelle vous êtes ou lorsqu'aucun chauffeur ne répond à sa demande.
 
@@ -51,7 +51,7 @@ Chacun ne voit que ce que son rôle exige. Vos collègues ne voient jamais votre
 - **Noms d'invités :** supprimés automatiquement 90 jours après la fin de la conférence.
 - **Pointages** (heures d'arrivée et de départ, lieu) : conservés 2 ans.
 - **Courses et historique d'audit :** conservés 10 ans. Les mises à jour de position courantes ne sont pas conservées dans l'historique.
-- **Mots de passe conservés :** supprimés après l'événement.
+- **Mots de passe conservés :** supprimés 7 jours après la fin de l'événement.
 - **Votre compte :** jusqu'à votre demande de suppression, ou jusqu'à sa clôture par un administrateur après l'événement.
 
 ## Partage

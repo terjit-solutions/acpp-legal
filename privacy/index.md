@@ -31,7 +31,7 @@ Contact for privacy questions: elyboidaha@gmail.com
 
 We do not use your data for advertising. We do not track you across other apps or websites. We do not sell your data.
 
-**Passwords.** Sign-in is handled by Supabase Authentication. During the conference event, we also keep an encrypted copy of each password that an administrator sets when creating or resetting an account. Authorised administrators can view that password to help you sign in, and each view is recorded (who viewed whose account, never the password itself). If you set your own password, that copy is deleted and your new password cannot be viewed by anyone. After the event, all stored copies are deleted and new passwords are issued.
+**Passwords.** Sign-in is handled by Supabase Authentication. During the conference event, we also keep an encrypted copy of the password that an administrator sets when creating or resetting a non-admin account. Authorised administrators can view the password of non-admin accounts to help the account holder sign in; the passwords of admin accounts cannot be viewed. Each view is recorded (who viewed whose account, never the password itself). If you set your own password, that copy is deleted and your new password cannot be viewed by anyone. All stored copies are deleted 7 days after the event ends, and new passwords are issued.
 
 **Driver phone numbers.** Your phone number is visible to the fleet manager and operations, and to the hotel for the ride you're on or when no driver answers its request.
 
@@ -57,7 +57,7 @@ Inside the conference, people see only what their role needs. Colleagues never s
 - **Guest names:** deleted automatically 90 days after the end of the conference.
 - **Attendance records** (clock-in and clock-out times and place): kept 2 years.
 - **Ride records and the audit record:** kept 10 years. Routine position updates are not kept in the audit record.
-- **Stored passwords:** deleted after the event.
+- **Stored passwords:** deleted 7 days after the event ends.
 - **Your account:** until you ask for it to be deleted, or until an admin closes it after the event.
 
 ## Who we share it with
