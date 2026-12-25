@@ -1,0 +1,6 @@
+# Install links used by /get/android/ and /get/iphone/ (the short URLs printed on the account cards).
+# Android: set apk_ready to true once a release with an asset named exactly ACPP.apk exists.
+android_apk_url: "https://github.com/terjit-solutions/acpp-legal/releases/latest/download/ACPP.apk"
+apk_ready: false
+# iPhone: the TestFlight public link now, the App Store link once approved. Empty = "available soon".
+ios_url: ""
