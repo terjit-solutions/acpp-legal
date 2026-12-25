@@ -56,7 +56,7 @@ Chacun ne voit que ce que son rôle exige. Vos collègues ne voient jamais votre
 
 ## Partage
 
-Uniquement avec les services qui font fonctionner l'application : Supabase (base de données, connexion, stockage), Expo, Apple et Google (notifications : Apple sur iPhone, Google sur Android), Apple Plans (cartes sur iPhone), Google Maps (cartes sur Android) et Sentry (données de plantage et de performance sans votre nom).
+Uniquement avec les services qui font fonctionner l'application : Supabase (base de données, connexion, stockage), Expo, Apple et Google (notifications : Apple sur iPhone, Google sur Android), Apple Plans (cartes sur iPhone), Google Maps (cartes sur Android) et Expo (EAS Update), qui fournit les mises à jour de l'application et reçoit l'adresse IP de l'appareil et la version de l'application, et Sentry (données de plantage et de performance sans votre nom).
 
 ## Vos droits : accès et suppression
 

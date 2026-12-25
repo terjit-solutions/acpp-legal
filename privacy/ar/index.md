@@ -68,6 +68,7 @@ lang: ar
 
 - **Supabase** تستضيف قاعدة البيانات وتسجيل الدخول والتخزين.
 - **Expo وApple وGoogle** توصل الإشعارات (Apple على iPhone وGoogle على Android).
+- **Expo (EAS Update)** توصل تحديثات التطبيق، وتستقبل عنوان IP للجهاز وإصدار التطبيق.
 - **Apple Maps** ترسم الخرائط على iPhone، و**Google Maps** ترسمها على Android.
 - **Sentry** تستقبل بيانات الأعطال والأداء دون اسمك.
 

@@ -66,6 +66,7 @@ Only with the services that run the app:
 
 - **Supabase** hosts the database, sign-in and storage.
 - **Expo, Apple and Google** deliver push notifications (Apple on iPhone, Google on Android).
+- **Expo (EAS Update)** delivers app updates; it receives the device's IP address and app version.
 - **Apple Maps** draws maps on iPhone; **Google Maps** draws them on Android.
 - **Sentry** receives crash and performance data without your name.
 
