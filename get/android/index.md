@@ -1,6 +1,5 @@
 ---
 title: ACPP Operations - Install on Android
-redirect_ready: apk_ready
 ---
 
 <p dir="ltr"><a href="#en">EN</a> | <a href="#fr">FR</a> | <a href="#ar" lang="ar">العربية</a></p>
