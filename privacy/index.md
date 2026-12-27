@@ -39,24 +39,25 @@ We do not use your data for advertising. We do not track you across other apps o
 
 ## Why we use it
 
-Only to run the conference:
+Only to run the conference and to plan the next one:
 
 - to offer each ride to the nearest free driver;
 - to record staff attendance at their workplace (clock-in works only inside the work zone);
 - to show fleet managers and hotel desks where a driver is and when the car will arrive, for their rides;
+- to measure how long rides take, compare drivers' ride times and plan how many cars are needed, using the ride records and drivers' positions while on duty;
 - to send you notifications about your work;
 - to keep an audit record, and to fix crashes and keep the app running well.
 
 ## Who can see what
 
-Inside the conference, people see only what their role needs. Colleagues never see your location. Admins see attendance and, to check it, the recorded positions. The fleet manager sees drivers' last known positions, phones, cars and rides, including guest names. A hotel desk sees the driver, car and estimated arrival for its own rides.
+Inside the conference, people see only what their role needs. Colleagues never see your location. Admins see attendance and, to check it, the recorded positions. The fleet manager sees drivers' last known positions, phones, cars and rides, including guest names. A hotel desk sees the driver, car and estimated arrival for its own rides. Reports that compare drivers' ride times are prepared for the conference organizers and are not shown in the app.
 
 ## How long we keep it
 
 - **Location points:** deleted automatically 90 days after the end of the conference, that is from April 14, 2027.
 - **Guest names:** deleted automatically 90 days after the end of the conference.
 - **Attendance records** (clock-in and clock-out times and place): kept 2 years.
-- **Ride records and the audit record:** kept 10 years. Routine position updates are not kept in the audit record.
+- **Ride records and the audit record:** kept 10 years. Routine position updates are not kept in the audit record. Ride times and distances worked out from drivers' positions are kept with the ride records, without the positions themselves.
 - **Stored passwords:** deleted 7 days after the event ends.
 - **Your account:** until you ask for it to be deleted, or until an admin closes it after the event.
 

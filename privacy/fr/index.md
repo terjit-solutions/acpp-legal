@@ -39,18 +39,18 @@ Nous n'utilisons pas vos données pour la publicité ni pour vous suivre dans d'
 
 ## Finalités
 
-Uniquement le fonctionnement de la conférence : proposer chaque course au chauffeur libre le plus proche, enregistrer la présence du personnel (le pointage ne fonctionne que dans la zone de travail), montrer aux responsables de flotte et aux hôtels où est le chauffeur et quand la voiture arrive pour leurs courses, envoyer des notifications de travail, tenir l'historique d'audit, corriger les plantages et suivre le bon fonctionnement.
+Uniquement le fonctionnement de la conférence et la préparation de la prochaine : proposer chaque course au chauffeur libre le plus proche, enregistrer la présence du personnel (le pointage ne fonctionne que dans la zone de travail), montrer aux responsables de flotte et aux hôtels où est le chauffeur et quand la voiture arrive pour leurs courses, mesurer la durée des courses, comparer les temps de course des chauffeurs et prévoir le nombre de voitures nécessaires (à partir des courses enregistrées et des positions des chauffeurs en service), envoyer des notifications de travail, tenir l'historique d'audit, corriger les plantages et suivre le bon fonctionnement.
 
 ## Qui voit quoi
 
-Chacun ne voit que ce que son rôle exige. Vos collègues ne voient jamais votre position. Les administrateurs voient les pointages et, pour les vérifier, les positions enregistrées. Le responsable de flotte voit les dernières positions des chauffeurs, leurs téléphones, voitures et courses, y compris les noms des invités. Une réception d'hôtel voit le chauffeur, la voiture et l'heure d'arrivée estimée de ses propres courses.
+Chacun ne voit que ce que son rôle exige. Vos collègues ne voient jamais votre position. Les administrateurs voient les pointages et, pour les vérifier, les positions enregistrées. Le responsable de flotte voit les dernières positions des chauffeurs, leurs téléphones, voitures et courses, y compris les noms des invités. Une réception d'hôtel voit le chauffeur, la voiture et l'heure d'arrivée estimée de ses propres courses. Les rapports qui comparent les temps de course des chauffeurs sont préparés pour les organisateurs de la conférence et n'apparaissent pas dans l'application.
 
 ## Durée de conservation
 
 - **Positions :** supprimées automatiquement 90 jours après la fin de la conférence, soit à partir du 14 avril 2027.
 - **Noms d'invités :** supprimés automatiquement 90 jours après la fin de la conférence.
 - **Pointages** (heures d'arrivée et de départ, lieu) : conservés 2 ans.
-- **Courses et historique d'audit :** conservés 10 ans. Les mises à jour de position courantes ne sont pas conservées dans l'historique.
+- **Courses et historique d'audit :** conservés 10 ans. Les mises à jour de position courantes ne sont pas conservées dans l'historique. Les durées et distances de course calculées à partir des positions des chauffeurs sont conservées avec les courses, sans les positions elles-mêmes.
 - **Mots de passe conservés :** supprimés 7 jours après la fin de l'événement.
 - **Votre compte :** jusqu'à votre demande de suppression, ou jusqu'à sa clôture par un administrateur après l'événement.
 
