@@ -9,7 +9,7 @@ title: ACPP Operations - Install on iPhone
 {% if site.data.links.ios_url != "" %}
 <p><a href="{{ site.data.links.ios_url }}"><strong>Install on iPhone</strong></a></p>
 <p dir="ltr"><small>{{ site.data.links.ios_url }}</small></p>
-<ol><li>Open this page on your iPhone and tap "Install on iPhone".</li><li>If you do not have TestFlight yet, the App Store offers to install it first; then come back and tap the link again.</li><li>Tap Install (or Accept, then Install), then open ACPP Operations.</li></ol>
+<ol><li>Open this page on your iPhone and tap "Install on iPhone".</li><li>The App Store opens. Tap Get, and confirm if your iPhone asks.</li><li>When the download ends, tap Open.</li></ol>
 {% else %}
 <p><strong>Available soon. Ask the operations desk.</strong></p>
 {% endif %}
@@ -20,7 +20,7 @@ title: ACPP Operations - Install on iPhone
 {% if site.data.links.ios_url != "" %}
 <p><a href="{{ site.data.links.ios_url }}"><strong>Installer sur iPhone</strong></a></p>
 <p dir="ltr"><small>{{ site.data.links.ios_url }}</small></p>
-<ol><li>Ouvrez cette page sur votre iPhone et touchez « Installer sur iPhone ».</li><li>Si TestFlight n’est pas encore installé, l’App Store vous propose de l’installer d’abord ; revenez ensuite et touchez de nouveau le lien.</li><li>Touchez Installer (ou Accepter, puis Installer), puis ouvrez ACPP Operations.</li></ol>
+<ol><li>Ouvrez cette page sur votre iPhone et touchez « Installer sur iPhone ».</li><li>L’App Store s’ouvre. Touchez Obtenir, et confirmez si votre iPhone le demande.</li><li>À la fin du téléchargement, touchez Ouvrir.</li></ol>
 {% else %}
 <p><strong>Bientôt disponible. Demandez au bureau des opérations.</strong></p>
 {% endif %}
@@ -31,7 +31,7 @@ title: ACPP Operations - Install on iPhone
 {% if site.data.links.ios_url != "" %}
 <p><a href="{{ site.data.links.ios_url }}"><strong>التثبيت على آيفون</strong></a></p>
 <p dir="ltr"><small>{{ site.data.links.ios_url }}</small></p>
-<ol><li>افتح هذه الصفحة على آيفون واضغط «التثبيت على آيفون».</li><li>إذا لم يكن TestFlight مثبّتًا لديك، يعرض عليك App Store تثبيته أولًا؛ ثم عُد واضغط الرابط مرة أخرى.</li><li>اضغط «تثبيت» (أو «قبول» ثم «تثبيت»)، ثم افتح ACPP Operations.</li></ol>
+<ol><li>افتح هذه الصفحة على آيفون واضغط «التثبيت على آيفون».</li><li>يفتح App Store. اضغط زر التنزيل، وأكّد إذا طلب جهازك ذلك.</li><li>عند انتهاء التنزيل، افتح ACPP Operations.</li></ol>
 {% else %}
 <p><strong>سيتوفر قريبًا. اسأل مكتب العمليات.</strong></p>
 {% endif %}

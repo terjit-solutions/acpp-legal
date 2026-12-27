@@ -7,7 +7,7 @@ lang: fr
 
 # ACPP Operations : Assistance
 
-ACPP Operations est l'application d'exploitation de la Conférence africaine pour la paix (Nouakchott, 9 au 11 janvier 2027). Elle est utilisée par les administrateurs, les responsables de flotte, les réceptions d'hôtel, les chauffeurs et le personnel ou les bénévoles.
+ACPP Operations est l'application d'exploitation de la Conférence africaine pour la paix (Nouakchott, 12 au 14 janvier 2027). Elle est utilisée par les administrateurs, les responsables de flotte, les réceptions d'hôtel, les chauffeurs et le personnel ou les bénévoles.
 
 ## Contact
 
@@ -48,5 +48,5 @@ Politique de confidentialité : [https://terjit-solutions.github.io/acpp-legal/p
 
 ## Installer l'application
 
-- **iPhone (TestFlight) :** ouvrez sur votre iPhone le lien TestFlight qui vous a été donné, installez TestFlight si on vous le demande, puis installez ACPP Operations.
+- **iPhone (App Store) :** ouvrez [la page d'installation]({{ site.baseurl }}/get/iphone/#fr) sur votre iPhone, touchez « Installer sur iPhone », puis Obtenir dans l'App Store, et ouvrez ACPP Operations.
 - **Android :** ouvrez sur votre téléphone Android le lien d'installation que le bureau des opérations vous donne (les chauffeurs le reçoivent par WhatsApp) et téléchargez le fichier. Si le téléphone le demande, autorisez l'installation d'applications depuis cette source (votre navigateur ou gestionnaire de fichiers). Ouvrez ensuite le fichier téléchargé, touchez Installer, puis ouvrez ACPP Operations.

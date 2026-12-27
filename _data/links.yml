@@ -2,5 +2,5 @@
 # Android: set apk_ready to true once a release with an asset named exactly ACPP.apk exists.
 android_apk_url: "https://github.com/terjit-solutions/acpp-legal/releases/latest/download/ACPP.apk"
 apk_ready: true
-# iPhone: the TestFlight public link now, the App Store link once approved. Empty = "available soon".
-ios_url: ""
+# iPhone: the App Store page. Empty shows "available soon".
+ios_url: "https://apps.apple.com/app/acpp-operations/id6789755123"

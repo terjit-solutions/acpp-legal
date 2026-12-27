@@ -7,12 +7,12 @@ lang: fr
 
 # ACPP Operations : Politique de confidentialité
 
-**Date d'effet :** 25 décembre 2026
-**Version :** 1.1
+**Date d'effet :** 28 décembre 2026
+**Version :** 1.2
 
 ## Qui gère cette application
 
-ACPP Operations est l'application interne de l'équipe des opérations de la Conférence africaine pour la paix, à Nouakchott (Mauritanie), du 9 au 11 janvier 2027. Elle est réservée aux administrateurs, responsables de flotte, réceptions d'hôtel, chauffeurs et personnel ou bénévoles. Il n'y a pas d'inscription publique : un administrateur crée chaque compte. L'application est distribuée aux testeurs par Apple TestFlight sur iPhone et par un lien d'installation sur Android.
+ACPP Operations est l'application interne de l'équipe des opérations de la Conférence africaine pour la paix, à Nouakchott (Mauritanie), du 12 au 14 janvier 2027. Elle est réservée aux administrateurs, responsables de flotte, réceptions d'hôtel, chauffeurs et personnel ou bénévoles. Il n'y a pas d'inscription publique : un administrateur crée chaque compte. L'application est disponible sur l'App Store pour iPhone et par un lien d'installation sur Android.
 
 Responsable du traitement : Ely Boidaha, East Lansing, Michigan, États-Unis.
 Contact pour les questions de confidentialité : elyboidaha@gmail.com
@@ -47,7 +47,7 @@ Chacun ne voit que ce que son rôle exige. Vos collègues ne voient jamais votre
 
 ## Durée de conservation
 
-- **Positions :** supprimées automatiquement 90 jours après la fin de la conférence, soit à partir du 11 avril 2027.
+- **Positions :** supprimées automatiquement 90 jours après la fin de la conférence, soit à partir du 14 avril 2027.
 - **Noms d'invités :** supprimés automatiquement 90 jours après la fin de la conférence.
 - **Pointages** (heures d'arrivée et de départ, lieu) : conservés 2 ans.
 - **Courses et historique d'audit :** conservés 10 ans. Les mises à jour de position courantes ne sont pas conservées dans l'historique.

@@ -7,12 +7,12 @@ lang: en
 
 # ACPP Operations: Privacy Policy
 
-**Effective date:** December 25, 2026
-**Version:** 1.1
+**Effective date:** December 28, 2026
+**Version:** 1.2
 
 ## Who runs this app
 
-ACPP Operations is the internal operations app of the African Conference for Peace, held in Nouakchott, Mauritania, on January 9-11, 2027. It is for conference admins, fleet managers, hotel desks, drivers and staff or volunteers. There is no public sign-up: an admin creates every account. The app is distributed to testers through Apple TestFlight on iPhone and through an install link on Android.
+ACPP Operations is the internal operations app of the African Conference for Peace, held in Nouakchott, Mauritania, on January 12-14, 2027. It is for conference admins, fleet managers, hotel desks, drivers and staff or volunteers. There is no public sign-up: an admin creates every account. The app is available on the App Store for iPhone and through an install link on Android.
 
 The data controller is: Ely Boidaha, East Lansing, Michigan, USA.
 Contact for privacy questions: elyboidaha@gmail.com
@@ -53,7 +53,7 @@ Inside the conference, people see only what their role needs. Colleagues never s
 
 ## How long we keep it
 
-- **Location points:** deleted automatically 90 days after the end of the conference, that is from April 11, 2027.
+- **Location points:** deleted automatically 90 days after the end of the conference, that is from April 14, 2027.
 - **Guest names:** deleted automatically 90 days after the end of the conference.
 - **Attendance records** (clock-in and clock-out times and place): kept 2 years.
 - **Ride records and the audit record:** kept 10 years. Routine position updates are not kept in the audit record.
