@@ -44,7 +44,7 @@ We do not use your data for advertising. We do not track you across other apps o
 
 Only to run the conference and to plan the next one:
 
-- to offer each ride to the nearest free driver;
+- to offer each ride to the nearest free driver, and to share rides fairly between drivers who are about as near;
 - to record staff attendance at their workplace (clock-in works only inside the work zone);
 - to show fleet managers and hotel desks where a driver is and when the car will arrive, for their rides;
 - to measure how long rides take, compare drivers' ride times and plan how many cars are needed, using the ride records and drivers' positions while on duty;

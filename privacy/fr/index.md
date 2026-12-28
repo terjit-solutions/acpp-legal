@@ -42,7 +42,7 @@ Nous n'utilisons pas vos données pour la publicité ni pour vous suivre dans d'
 
 ## Finalités
 
-Uniquement le fonctionnement de la conférence et la préparation de la prochaine : proposer chaque course au chauffeur libre le plus proche, enregistrer la présence du personnel (le pointage ne fonctionne que dans la zone de travail), montrer aux responsables de flotte et aux hôtels où est le chauffeur et quand la voiture arrive pour leurs courses, mesurer la durée des courses, comparer les temps de course des chauffeurs et prévoir le nombre de voitures nécessaires (à partir des courses enregistrées et des positions des chauffeurs en service), envoyer des notifications de travail, tenir l'historique d'audit, corriger les plantages et suivre le bon fonctionnement.
+Uniquement le fonctionnement de la conférence et la préparation de la prochaine : proposer chaque course au chauffeur libre le plus proche, en répartissant équitablement les courses entre chauffeurs à distance semblable, enregistrer la présence du personnel (le pointage ne fonctionne que dans la zone de travail), montrer aux responsables de flotte et aux hôtels où est le chauffeur et quand la voiture arrive pour leurs courses, mesurer la durée des courses, comparer les temps de course des chauffeurs et prévoir le nombre de voitures nécessaires (à partir des courses enregistrées et des positions des chauffeurs en service), envoyer des notifications de travail, tenir l'historique d'audit, corriger les plantages et suivre le bon fonctionnement.
 
 ## Qui voit quoi
 
